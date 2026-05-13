@@ -1,0 +1,184 @@
+Technical Assignment 
+Assignment Title: Personal Finance & Budget Tracking Application 
+Objective 
+Build a full-stack web application that allows users to track their income, expenses, 
+budgets, and financial insights through a structured dashboard. 
+This assignment evaluates your ability to design scalable systems, implement clean UI 
+components, structure backend services, and manage data efficiently. 
+You are free to choose your preferred stack, but modern frameworks such as React, 
+Next.js, or similar frontend frameworks are preferred. 
+ 
+Core Requirements 
+1. User Authentication 
+Implement basic authentication. 
+Required features: 
+• User registration 
+• Login / Logout 
+• Password protection 
+• Secure session handling 
+ 
+2. Income & Expense Management 
+Users must be able to manage financial transactions. 
+Each transaction should contain: 
+• Title 
+• Amount 
+• Category 
+• Transaction type (Income / Expense) 
+• Date 
+• Optional note 
+Features required: 
+• Add transaction 
+• Edit transaction 
+• Delete transaction 
+• List transactions 
+• Filter transactions by: 
+• Date range 
+• Category 
+• Type 
+ 
+3. Budget Management 
+Users should be able to define budgets. 
+Each budget should include: 
+• Category 
+• Budget amount 
+• Time period (Monthly recommended) 
+ 
+Features: 
+• Create budget 
+• Update budget 
+• View budget progress 
+• Alert or visual indicator when spending exceeds budget 
+4. Categories 
+Allow users to manage categories. 
+Examples: 
+Income categories 
+• Salary 
+• Freelance 
+• Investments 
+Expense categories 
+• Food 
+• Transport 
+• Rent 
+• Entertainment 
+Features: 
+• Add category 
+• Edit category 
+• Delete category 
+ 
+5. Dashboard 
+A data-driven dashboard must be implemented. 
+Dashboard should include: 
+Financial Summary 
+• Total income 
+• Total expenses 
+• Current balance 
+• Budget usage 
+Visual Insights 
+Include charts such as: 
+• Expense distribution by category 
+• Monthly income vs expenses 
+• Budget vs actual spending 
+• Recent transactions list 
+Candidates may use any charting library. 
+Examples: 
+• Recharts 
+• Chart.js 
+• E-Charts 
+ 
+Technical Requirements 
+Frontend 
+Preferred frameworks: 
+• React 
+• Next.js 
+• Angular 
+• Vue 
+UI expectations: 
+• Responsive layout 
+• Component-based structure 
+• Clean reusable components 
+• Well-structured folder organization 
+Backend 
+You may use any backend framework such as: 
+• Node.js / Express 
+• Python / FastAPI 
+• NestJS 
+• Django 
+• Spring Boot 
+Required: 
+• REST API 
+• Proper request validation 
+• Clean service / controller structure 
+ 
+Database 
+You may choose any database: 
+Examples: 
+• PostgreSQL 
+• MySQL 
+• MongoDB 
+ 
+ 
+  
+Deliverables 
+Candidates must submit the following: 
+1. Presentation 
+Candidates must prepare a short technical presentation explaining their solution. 
+The presentation should cover: 
+• System architecture overview  
+• Database design explanation  
+• Key frontend components  
+• API design and backend structure  
+• Challenges faced and how they were solved  
+• Possible future improvements  
+Accepted formats: 
+• Google Slides  
+ 
+2. GitHub Repository 
+The repository must contain: 
+• Frontend code  
+• Backend code  
+• Setup Instructions README file: 
+1. Installing dependencies  
+2. Running frontend  
+3. Running backend  
+4. Running database 
+ 
+ 
+ 
+ 
+3. ER Diagram 
+Provide an Entity Relationship Diagram that explains your database design. 
+Accepted formats: 
+• Diagram link  
+ 
+ 
+4. Video Explanation / Demo 
+If the application is fully or partially developed, candidates must submit a short video 
+explanation (demo) of the application. 
+The video should ideally cover: 
+• Application walkthrough  
+• Key features implemented  
+• Frontend flow  
+Accepted formats: 
+• Google Drive link  
+ 
+ 
+ 
+  
+Evaluation Criteria 
+Your solution will be evaluated based on: 
+• System design 
+• Code quality 
+• UI structure 
+• Component reusability 
+• API design 
+• Database design 
+• Documentation clarity 
+• Technical explanation during the presentation 
+ 
+Submission 
+Please share: 
+• GitHub repository link 
+• Video link 
+• ER diagram link 
+• Presentation file link 
+ 
